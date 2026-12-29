@@ -261,3 +261,20 @@ start and select buttons. */
 }
 
 /*END XBOX Controller Styling*/
+
+body {
+  background-color: rgba(0, 0, 0, 0);
+  margin: 0px auto;
+  overflow: hidden;
+}
+
+#gamepads .controller.disconnected {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  transition: visibility 0s 5s, opacity 5s linear !important;
+}
+
+#gamepads .controller:not(.disconnected) {
+  visibility: visible !important;
+  transition: none !important;
+}
